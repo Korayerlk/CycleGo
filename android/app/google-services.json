@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "645939657656",
+    "project_id": "bisiklet-demo",
+    "storage_bucket": "bisiklet-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645939657656:android:9714399831ad2d6012ed4d",
+        "android_client_info": {
+          "package_name": "com.example.example01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARlEDLHg7x53RYDoa3mSdr3mSwAPOCQpM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
